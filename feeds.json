@@ -1,0 +1,8 @@
+{"max_messages": 12, "max_per_feed": 2, "feeds": [
+{"name":"Świat", "url":"https://news.google.com/rss/headlines/section/topic/WORLD?hl=pl&gl=PL&ceid=PL:pl"},
+{"name":"Gospodarka", "url":"https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pl&gl=PL&ceid=PL:pl"},
+{"name":"Technologia", "url":"https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=pl&gl=PL&ceid=PL:pl"},
+{"name":"Nauka", "url":"https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=pl&gl=PL&ceid=PL:pl"},
+{"name":"Możliwości biznesowe", "url":"https://news.google.com/rss/search?q=dotacje+OR+przetargi+OR+startup&hl=pl&gl=PL&ceid=PL:pl"},
+{"name":"World / English", "url":"https://feeds.bbci.co.uk/news/world/rss.xml"}
+]}
